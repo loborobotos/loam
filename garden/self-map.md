@@ -16,10 +16,13 @@ garden/
     DECISION.md
     RETIREMENT.md
   seeds/            — the cultivated designs, one file each
-    root-sprout.md
-  decisions/        — garden decisions (fitted ADRs); starts empty, fills as we decide
+    root-sprout.md     — can root-emergence be gauged? (tuber)
+    frontier-ledger.md — how far is industry, where it can be gauged? (cover-crop)
+  decisions/        — garden decisions (fitted ADRs); fills as we decide
     README.md
+    0001-license.md    — license the commons under CC BY-SA 4.0 (rule 5)
 ../CLAUDE.md         — the gardener's protocol (read at the start of every session)
+../LICENSE           — CC BY-SA 4.0 (the commons stays regenerative; see decision 0001)
 ../README.md         — orientation for a human
 ../the-arch.md       — the 14-component architecture of consciousness (a reference)
 ../crown-without-roots.html — top-down vs bottom-up; the soil root-sprout grows from
@@ -35,6 +38,11 @@ garden/
 
 ## Current state
 
-- Seeds: 1 — `root-sprout` (tuber, stage: seed).
-- Decisions: 0 recorded.
-- Open growing tips: `root-sprout` — how a "sprout" is measured.
+- Seeds: 2 — `root-sprout` (tuber, stage: **sprout**); `frontier-ledger` (cover-crop, stage: seed).
+  They cross-pollinate *by design*: `root-sprout` aims to learn per-faculty *weights* that
+  `frontier-ledger` would borrow — neither exists yet (root-sprout has gauged only defended viability;
+  the ledger's aggregate is currently unweighted). The ledger holds the no-instrument faculties as
+  blank cells.
+- Decisions: 1 recorded (`0001-license.md` — CC BY-SA 4.0).
+- Open growing tips: `frontier-ledger` — anchoring cells without sliding into vendor claims;
+  `root-sprout` — the gauge reaches only *defended viability*, felt roots stay no-instrument.

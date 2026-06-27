@@ -29,8 +29,8 @@ would falsify it, its crop-type, its intended yield, and a cultivation log of ho
 - **Climber** — needs a trellis; only takes shape attached to external structure or another seed.
 
 ### Intended yield — not every seed runs
-Most seeds yield **understanding**, **soil-enrichment**, or **cross-pollination**, and never "run."
-Only the seeds whose fate *is* to run are eventually **grafted onto rootstock that can grow them** —
+Most seeds yield **understanding** or **soil-enrichment**, and never "run." Only the seeds whose fate
+*is* to run yield a **runnable-artifact**, eventually **grafted onto rootstock that can grow them** —
 and the rootstock is `engine-template` (out of scope here; running is downstream). Whether a seed is
 a *runner* is itself cultivated, and is usually unknown at planting.
 
