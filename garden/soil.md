@@ -5,21 +5,21 @@ here. Honest notebook, not a self (rule 3). Disk is the truth; the context windo
 **re-ground from this file at the start of every session.**
 
 ## Status
-- Seeds: 4 — `root-sprout` (tuber, stage: **sprout**); `frontier-ledger` (cover-crop, stage: **sprout**);
+- Seeds: 4 — `root-gauge` (tuber, stage: **sprout**); `frontier-ledger` (cover-crop, stage: **sprout**);
   `atlas` (climber, stage: seed); `commons` (perennial, stage: seed).
 - Decisions: 1 — `0001-license.md` (CC BY-SA 4.0).
 - Open growing tips:
   - `commons` — (1) is upstream honesty enforceable across untrusted forks by *structure* (a germination
     check riding every fork), not goodwill? (2) can "rise to the top" be an honest ranking — evidence-based,
     contestable, non-scalar (a quality-diverse archive), never gamed stars? (3) **how to gauge "symbiosis
-    potential" at all** — an open hole shared with `root-sprout` + `frontier-ledger`; (4) when it matures, a
+    potential" at all** — an open hole shared with `root-gauge` + `frontier-ledger`; (4) when it matures, a
     recorded decision to amend `RULES.md` (single → many gardeners).
   - `atlas` — stay *general* (renders any seed/garden/fork, not just the ledger); holes-as-holes, no scalar;
     the fork/rearrange/compare view; the bespoke fork-graph, glow, and time-scrub.
   - `frontier-ledger` — anchoring more cells to real instruments without sliding into vendor claims; can the
     6 glowing faculties ever earn an instrument, or are they permanent holes? the downstream runnable +
     GitHub-driven form if/when it graduates.
-  - `root-sprout` — the gauge covers only *defended viability*; felt-continuity and phenomenal-stakes
+  - `root-gauge` — the gauge covers only *defended viability*; felt-continuity and phenomenal-stakes
     remain no-instrument (now tracked as `frontier-ledger`'s glowing cells). Its learned per-faculty
     *weights* are exactly the ledger's forkable "arrangement" variables — neither exists yet.
 
@@ -37,9 +37,9 @@ Real 2026 work the garden measures against (kept honest — claims vs findings):
   current system conscious, no obvious technical barrier. The no-instrument ceiling. **finding (review verdict).**
 
 ## Gardener's log
-- 2026-06-26 — Garden created. Planted `root-sprout` (first seed). Rules set (seven + amendment).
+- 2026-06-26 — Garden created. Planted `root-gauge` (first seed). Rules set (seven + amendment).
   Method adopted: decision records, self-map, templates, rule-tuning-as-recorded-act.
-- 2026-06-26 — Session "sprout." Advanced `root-sprout` seed→sprout by naming its gauge (counterfactual
+- 2026-06-26 — Session "sprout." Advanced `root-gauge` seed→sprout by naming its gauge (counterfactual
   viability defense under OOD, unrewarded perturbation), honestly bounded to one of three roots. Planted
   `frontier-ledger` (Rob's second project): an honest, hole-aware percent-to-consciousness instrument —
   first cultivation anchored 9/16 faculties to independent 2026 benchmarks, left 6 faculties blank,
@@ -70,3 +70,7 @@ Real 2026 work the garden measures against (kept honest — claims vs findings):
   sprout as the first forkable/rearrangeable exemplar. Nothing built — every runtime grafts downstream onto
   `engine-template`. Deferred (recorded, not done): amending `RULES.md` single → many gardeners, its own
   future decision, once `commons` matures. Seeds 2 → 4.
+- 2026-07-06 — Renamed seed `root-sprout` → `root-gauge`. The old name carried a growth-*stage* word that
+  collided with the `stage:` field and with the sibling naming convention (seeds named for what they *are*);
+  `root-gauge` names the instrument — the gauge for root-emergence, sibling to `frontier-ledger`. A pure
+  rename + reference sweep across 7 files; no design change; git preserves the prior path. Seeds still 4.

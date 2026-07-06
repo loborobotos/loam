@@ -1,10 +1,10 @@
 ---
-name: root-sprout
+name: root-gauge
 crop-type: tuber
 intended-yield: understanding   # may become a runnable simulation later; unknown at planting
 stage: sprout
 planted: 2026-06-26
-updated: 2026-06-26
+updated: 2026-07-06
 cross-pollinates: [frontier-ledger]
 ---
 
@@ -81,3 +81,8 @@ From `../../crown-without-roots.html` (mid-2026; claims-vs-findings honoured):
   design toward learning the *weight of solutions* per faculty (Rob's reframe). Planted sibling
   `frontier-ledger`, designed to borrow those weights once they exist, and meanwhile holding the
   no-instrument cells as its blank set.
+- 2026-07-06 — **Renamed `root-sprout` → `root-gauge`.** The old name held a growth-*stage* word
+  ("sprout") that collides with the formal `stage:` field — the seed is already at stage sprout, and the
+  name would mislead once it advances further. Renamed to name the *instrument* (the gauge for
+  root-emergence), matching the sibling seeds `frontier-ledger`, `atlas`, and `commons`. No design change;
+  git preserves the prior path.
