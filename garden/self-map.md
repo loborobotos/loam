@@ -16,7 +16,7 @@ garden/
     DECISION.md
     RETIREMENT.md
   seeds/            — the cultivated designs, one file each
-    root-sprout.md     — can root-emergence be gauged? (tuber)
+    root-gauge.md     — can root-emergence be gauged? (tuber)
     frontier-ledger.md — how far is industry, where it can be gauged? (cover-crop → runner-seed)
     atlas.md           — the general honest surface/lens for any seed/garden/fork (climber)
     commons.md         — Loam grown as a multi-gardener, forkable commons (perennial)
@@ -27,7 +27,7 @@ garden/
 ../LICENSE           — CC BY-SA 4.0 (the commons stays regenerative; see decision 0001)
 ../README.md         — orientation for a human
 ../the-arch.md       — the 14-component architecture of consciousness (a reference)
-../crown-without-roots.html — top-down vs bottom-up; the soil root-sprout grows from
+../crown-without-roots.html — top-down vs bottom-up; the soil root-gauge grows from
 ```
 
 ## How it fits together
@@ -40,17 +40,17 @@ garden/
 
 ## Current state
 
-- Seeds: 4 — `root-sprout` (tuber, **sprout**); `frontier-ledger` (cover-crop → runner-seed, **sprout**);
+- Seeds: 4 — `root-gauge` (tuber, **sprout**); `frontier-ledger` (cover-crop → runner-seed, **sprout**);
   `atlas` (climber, seed); `commons` (perennial, seed). The graph:
-  `root-sprout` → learns per-faculty *weights* → `frontier-ledger` (the instrument, currently unweighted)
+  `root-gauge` → learns per-faculty *weights* → `frontier-ledger` (the instrument, currently unweighted)
   → *rendered by* `atlas` (the general surface — renders any seed/garden/fork, not just the ledger) →
   `commons` (the ecosystem) makes every seed **forkable/rearrangeable**, is browsed *through* the atlas,
   and selects arrangements by **symbiosis potential**. Honest holes: the ledger's no-instrument faculties
-  stay blank; gauging symbiosis potential is itself no-instrument (shared with `root-sprout` +
+  stay blank; gauging symbiosis potential is itself no-instrument (shared with `root-gauge` +
   `frontier-ledger`).
 - Decisions: 1 recorded (`0001-license.md` — CC BY-SA 4.0). `commons`'s maturation would justify a future
   decision amending `RULES.md` (single → many gardeners); deliberately deferred (reflect before amending).
 - Open growing tips: `commons` — honesty structural across untrusted forks; an honest non-scalar symbiosis
   ranking; how to gauge symbiosis at all. `atlas` — stay general (not frontier-owned); holes-as-holes.
   `frontier-ledger` — anchoring cells without vendor-claim drift; the downstream runnable form.
-  `root-sprout` — the gauge reaches only *defended viability*, felt roots stay no-instrument.
+  `root-gauge` — the gauge reaches only *defended viability*, felt roots stay no-instrument.

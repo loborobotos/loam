@@ -17,7 +17,7 @@ felt duration, for 16).
 - `garden/RULES.md` — the constitution (what Loam is; the seven rules; what a seed is; crop-types).
 - `garden/self-map.md` — the garden's living anatomy.
 - `garden/soil.md` — the accumulating record. Re-ground here.
-- `garden/seeds/` — the cultivated designs (start with `root-sprout`).
+- `garden/seeds/` — the cultivated designs (start with `root-gauge`).
 - `garden/templates/` — one template per artifact (seed, decision, retirement).
 - `garden/decisions/` — garden decisions (fitted ADRs).
 - `CLAUDE.md` — the gardener's protocol, read each session.

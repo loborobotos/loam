@@ -5,7 +5,7 @@ intended-yield: soil-enrichment   # a mission + a method; the runtime that would
 stage: seed
 planted: 2026-07-05
 updated: 2026-07-05
-cross-pollinates: [frontier-ledger, atlas, root-sprout]
+cross-pollinates: [frontier-ledger, atlas, root-gauge]
 ---
 
 ## Question
@@ -46,7 +46,7 @@ leaderboard** — that is the crown-number this whole garden refuses, and leader
 findings. Instead, rank on **evidence** (demonstrated findings, not claims), keep it **contestable** (with
 provenance), and prefer **quality-diversity over one axis** — an *archive of the best arrangement per
 niche* (MAP-Elites style), not one winner. And **how to gauge symbiosis potential is itself an open
-falsifiable question** — the same wall `root-sprout` (can emergence be gauged?) and `frontier-ledger` (how
+falsifiable question** — the same wall `root-gauge` (can emergence be gauged?) and `frontier-ledger` (how
 far, where it *can* be gauged?) already hit. Until an instrument exists it stays a **hole**, never a guess.
 
 **Its surface is the `atlas`.** The commons is not a bespoke app; it is browsed, forked, rearranged, and
@@ -101,5 +101,5 @@ Claims-vs-findings honoured; maturity marked where it matters.
   *honestly* (evidence-based, contestable, non-scalar, quality-diverse), browsed through the general `atlas`.
   `frontier-ledger` is the first forkable/rearrangeable exemplar. Open holes named honestly: semantic
   verification at volume, trust that federates, and an honest symbiosis instrument (the last shared with
-  `root-sprout` and `frontier-ledger`). Names considered: `heirloom` (open-pollinated, freely shared seeds),
+  `root-gauge` and `frontier-ledger`). Names considered: `heirloom` (open-pollinated, freely shared seeds),
   `mycelium` (the connective network) — `commons` chosen for clarity, rule 5's own word.

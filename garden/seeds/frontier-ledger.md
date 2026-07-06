@@ -5,7 +5,7 @@ intended-yield: runnable-artifact   # runner-seed; its runtime (DB/ingestion/sur
 stage: sprout
 planted: 2026-06-26
 updated: 2026-07-05
-cross-pollinates: [root-sprout, atlas]
+cross-pollinates: [root-gauge, atlas]
 ---
 
 ## Question
@@ -24,7 +24,7 @@ A ledger (cultivated here, not run as a live scraper). One row per faculty; colu
   — `crown-without-roots`'s five "glowing" cards (no external test can verify them) plus Narrative
   continuity, whose persona-string proxy the ledger finds equally ungauged — are reported as a separate
   explicit set, marked "—", not assigned a guessed percentage.
-- Optionally weight the instrumented cells by `root-sprout`'s "weight of solutions" (which faculties
+- Optionally weight the instrumented cells by `root-gauge`'s "weight of solutions" (which faculties
   carry the felt base), so the picture isn't a flat average that lets a saturated crown drown out an
   empty base.
 
@@ -51,7 +51,7 @@ success score measures the *proxy*, not the rich faculty.
 
 **First forkable exemplar of `commons`.** The ledger is the first garden-component a gardener (or their
 agent) forks and *rearranges*: its variables — the faculty set, the per-faculty weights (borrowed from
-`root-sprout`, currently uniform), the chosen instruments and proxies — are exactly the *arrangement* a
+`root-gauge`, currently uniform), the chosen instruments and proxies — are exactly the *arrangement* a
 fork tunes. A fork may stay private or open; forks are surfaced (through the `atlas`) by symbiosis
 potential. What a *runnable* ledger would need — a store, GitHub-driven ingestion with a claim→finding
 certification gate, an MCP/JSON-LD backend — grafts downstream onto `engine-template`, not here.
@@ -106,12 +106,12 @@ vendor/self-report figures kept as claims)
   technical barrier. The no-instrument ceiling. **finding (a review's verdict).**
 
 ## Cultivation log
-- 2026-06-26 — Planted as the garden's measurement instrument and the sibling/inverse of `root-sprout`:
+- 2026-06-26 — Planted as the garden's measurement instrument and the sibling/inverse of `root-gauge`:
   it asks "can emergence be gauged?", this asks "how far is the field, where it *can* be gauged?". Both
   hit the same wall — the glowing faculties. First cultivation done: 9 of 16 faculties anchored to
   independent 2026 benchmarks (findings), 1 left as claim (attention = mechanism, not faculty), 6 left
   blank as no-instrument. Notable cross-pollination: the *Mirror* metacognition result (self-report
-  must be measured externally) independently arrives at `root-sprout`'s self-report disqualification.
+  must be measured externally) independently arrives at `root-gauge`'s self-report disqualification.
 - 2026-06-27 — **Adversarial audit + correction.** An 84-agent pre-publish audit re-verified every cell
   against primary sources. Substance held (Mirror, ToMBench, ARC-AGI-2/3, V-JEPA 2, LeCun's $1.03B,
   GEN-0 270k all confirmed), but four imports from web-*summaries* were misattributed and are now fixed:
@@ -126,5 +126,5 @@ vendor/self-report figures kept as claims)
   aggregated to a vector-with-holes, **no single scalar "% conscious"** by construction; holes stay typed,
   claim-vs-finding first-class, the score measures the proxy. Named the ledger the **first forkable/
   rearrangeable exemplar** of the new `commons` seed: its variables (faculty set, per-faculty weights from
-  `root-sprout`, chosen instruments) are the *arrangement* a fork tunes. intended-yield → runnable-artifact;
+  `root-gauge`, chosen instruments) are the *arrangement* a fork tunes. intended-yield → runnable-artifact;
   the runtime (store, GitHub-driven ingestion with a claim→finding gate, MCP backend) grafts downstream.

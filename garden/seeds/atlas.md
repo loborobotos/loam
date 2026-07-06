@@ -5,7 +5,7 @@ intended-yield: runnable-artifact   # a surface; designed here, built downstream
 stage: seed
 planted: 2026-07-05
 updated: 2026-07-05
-cross-pollinates: [commons, frontier-ledger, root-sprout]
+cross-pollinates: [commons, frontier-ledger, root-gauge]
 ---
 
 ## Question
@@ -33,7 +33,7 @@ source does not assert. Capabilities:
 **Exemplar render #1 is the `frontier-ledger`:** the atlas of the sixteen faculties in five bands — bands,
 glow-for-holes, per-faculty distributions, and a frontier time-scrub in which a hole *stops glowing and
 becomes a distribution* the moment it earns an independent instrument (never a rising aggregate needle). But
-the same lens renders `root-sprout`, `commons`, or any forked garden. **Radar charts and scalar gauges are
+the same lens renders `root-gauge`, `commons`, or any forked garden. **Radar charts and scalar gauges are
 explicitly forbidden** — a radar turns a hole into a low or broken spoke; a gauge is the crown-number.
 
 Built downstream on `engine-template`. A **portability floor** collapses any view to a self-contained HTML
