@@ -4,8 +4,8 @@ crop-type: climber              # takes shape on the engine-template trellis; at
 intended-yield: runnable-artifact   # a surface; designed here, built downstream
 stage: seed
 planted: 2026-07-05
-updated: 2026-07-05
-cross-pollinates: [commons, frontier-ledger, root-gauge]
+updated: 2026-07-06
+cross-pollinates: [commons, frontier-ledger, root-gauge, quantum-ledger]
 ---
 
 ## Question
@@ -76,3 +76,8 @@ runs here.
   is browsed, forked, and symbiosis-compared, and it subsumes what an earlier sketch called a whole-garden
   "greenhouse" into one concept. Single source of truth is the git markdown; the app is a pure projection;
   holes glow, no scalar renders. Built downstream. `frontier-ledger` is exemplar render #1.
+- 2026-07-06 — Cross-pollination link added: `quantum-ledger` (planted this session) is the atlas's first
+  **out-of-domain** exemplar candidate — a garden component that is neither the frontier-ledger nor a
+  consciousness seed. Whether the atlas can render it honestly (holes glow, claim-vs-finding preserved, the
+  new `finding-reverted-to-claim` state shown as certification-history) is a direct test of the atlas's own
+  falsifier ("if it can only render the frontier-ledger, it is not the atlas"). No design change here.

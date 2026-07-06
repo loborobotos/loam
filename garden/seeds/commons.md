@@ -4,8 +4,8 @@ crop-type: perennial          # foundational, long-horizon; its value IS the com
 intended-yield: soil-enrichment   # a mission + a method; the runtime that would enact it grafts downstream
 stage: seed
 planted: 2026-07-05
-updated: 2026-07-05
-cross-pollinates: [frontier-ledger, atlas, root-gauge]
+updated: 2026-07-06
+cross-pollinates: [frontier-ledger, atlas, root-gauge, quantum-ledger]
 ---
 
 ## Question
@@ -103,3 +103,10 @@ Claims-vs-findings honoured; maturity marked where it matters.
   verification at volume, trust that federates, and an honest symbiosis instrument (the last shared with
   `root-gauge` and `frontier-ledger`). Names considered: `heirloom` (open-pollinated, freely shared seeds),
   `mycelium` (the connective network) — `commons` chosen for clarity, rule 5's own word.
+- 2026-07-06 — Cross-pollination link added: `quantum-ledger` is the first *out-of-domain* fork of an
+  arrangement (the frontier-ledger's, rearranged to quantum milestones) — a first stress-test of whether the
+  "arrangement" concept generalizes beyond consciousness. **Honest bound (carried in `quantum-ledger` too):**
+  it is a single-gardener, cooperative, in-repo rearrangement, so it tests arrangement *expressiveness* only
+  — this commons's actual falsifier machinery (untrusted forks, the germination check surviving adversaries,
+  honesty-by-structure-not-goodwill) stays **untested**, exactly the open growing-tip #1 already logged. No
+  design change here.
