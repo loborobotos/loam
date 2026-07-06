@@ -4,8 +4,8 @@ crop-type: cover-crop          # yield is the commons: it feeds every seed's fro
 intended-yield: runnable-artifact   # runner-seed; its runtime (DB/ingestion/surface) grafts downstream
 stage: sprout
 planted: 2026-06-26
-updated: 2026-07-05
-cross-pollinates: [root-gauge, atlas]
+updated: 2026-07-06
+cross-pollinates: [root-gauge, atlas, quantum-ledger, interactive-gauge, substrate-null]
 ---
 
 ## Question
@@ -128,3 +128,14 @@ vendor/self-report figures kept as claims)
   rearrangeable exemplar** of the new `commons` seed: its variables (faculty set, per-faculty weights from
   `root-gauge`, chosen instruments) are the *arrangement* a fork tunes. intended-yield → runnable-artifact;
   the runtime (store, GitHub-driven ingestion with a claim→finding gate, MCP backend) grafts downstream.
+- 2026-07-06 — **Two upstream proposals arrive from the quantum triplet (cross-pollination in, rule 4).**
+  `quantum-ledger` — the first *out-of-domain* fork of this ledger's arrangement (milestones instead of
+  faculties) — surfaces two genome extensions this ledger will itself need: (1) a **`finding-reverted-to-
+  claim`** cell state, recorded as an *event in a cell's certification history* with provenance (rule 3),
+  never a silent overwrite — the consciousness analog is benchmark **contamination/saturation** de-certifying
+  a faculty cell that once read "finding" (quantum's Sycamore/IBM reversions are the exemplar); and (2) an
+  intermediate evidence grade, **vendor-run/peer-reviewed/not-independently-replicated**, between claim and
+  finding. From `interactive-gauge`: the six glowing holes can be **typed** — "no instrument, missing:
+  {substrate theory | formal spec | hardness assumption | interactive binding}" — instead of a bare "—",
+  which begins to answer the open growing tip "can the glowing faculties ever earn an instrument?". Nothing
+  merged into the ledger's schema yet; logged as incoming PRs to consider when the ledger next advances.

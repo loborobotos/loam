@@ -5,7 +5,7 @@ intended-yield: understanding   # may become a runnable simulation later; unknow
 stage: sprout
 planted: 2026-06-26
 updated: 2026-07-06
-cross-pollinates: [frontier-ledger]
+cross-pollinates: [frontier-ledger, interactive-gauge, substrate-null]
 ---
 
 ## Question
@@ -86,3 +86,12 @@ From `../../crown-without-roots.html` (mid-2026; claims-vs-findings honoured):
   name would mislead once it advances further. Renamed to name the *instrument* (the gauge for
   root-emergence), matching the sibling seeds `frontier-ledger`, `atlas`, and `commons`. No design change;
   git preserves the prior path.
+- 2026-07-06 — **Cross-pollination from the quantum triplet (in, rule 4).** `interactive-gauge` names this
+  gauge's honest epistemic grade: it is **passive and statistical** (perturb viability OOD, watch, infer
+  from the generalization gap) — a *defeasible* signal, **XEB-grade**, spoofable in principle by a smarter
+  crown, exactly as classical spoofers killed XEB. The open question it hands back: can this gauge be
+  *upgraded* from defeasible-indicator to **sound-under-assumption** (Mahadev-grade: commit-then-challenge,
+  so faking is infeasible unless a named assumption falls)? And `substrate-null` defends this seed's
+  standing premise — that the felt base can be gauged on a *classical* substrate — by holding the
+  quantum-substrate alternative as an honest, un-fired null rather than an assumption. No design change here;
+  logged as the frame in which a future sprout would be argued.

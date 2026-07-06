@@ -5,10 +5,20 @@ here. Honest notebook, not a self (rule 3). Disk is the truth; the context windo
 **re-ground from this file at the start of every session.**
 
 ## Status
-- Seeds: 4 — `root-gauge` (tuber, stage: **sprout**); `frontier-ledger` (cover-crop, stage: **sprout**);
-  `atlas` (climber, stage: seed); `commons` (perennial, stage: seed).
+- Seeds: 7 — `root-gauge` (tuber, stage: **sprout**); `frontier-ledger` (cover-crop, stage: **sprout**);
+  `atlas` (climber, stage: seed); `commons` (perennial, stage: seed); `quantum-ledger` (climber, stage: seed);
+  `interactive-gauge` (climber, stage: seed); `substrate-null` (perennial, stage: seed).
 - Decisions: 1 — `0001-license.md` (CC BY-SA 4.0).
 - Open growing tips:
+  - `quantum-ledger` — deliver the generality verdict as a documented *arrangement-vs-genome delta* (not a
+    bare yes/no), and upstream its two mechanisms (`finding-reverted-to-claim` as certification-history; the
+    vendor-run evidence grade) to `frontier-ledger`/`atlas`; then retire — it is a case-study, not a mission.
+  - `interactive-gauge` — can any inner-state gauge be upgraded from defeasible-indicator (XEB-grade) to
+    sound-under-assumption (Mahadev-grade)? Formulate one protocol-certifiable property for one glowing
+    faculty — or return the typed-hole negative (which of the 4 ingredients each glowing cell is missing).
+  - `substrate-null` — keep the substrate-claim adjudication protocol runnable each season; watch flip (a)
+    (in-vivo ms-scale microtubule coherence) — the only currently observable-event flip; don't let the null
+    be held smugly (re-root condition).
   - `commons` — (1) is upstream honesty enforceable across untrusted forks by *structure* (a germination
     check riding every fork), not goodwill? (2) can "rise to the top" be an honest ranking — evidence-based,
     contestable, non-scalar (a quality-diverse archive), never gamed stars? (3) **how to gauge "symbiosis
@@ -35,6 +45,13 @@ Real 2026 work the garden measures against (kept honest — claims vs findings):
   **finding** — independently echoes the garden's self-report disqualification.
 - Butlin, Long, Bengio et al., Trends in Cognitive Sciences 2025 (DOI 10.1016/j.tics.2025.10.011) — no
   current system conscious, no obvious technical barrier. The no-instrument ceiling. **finding (review verdict).**
+- *Quantum frontier* (a second frontier, entered 2026-07-06 as a method case-study) — the verified
+  milestone table lives in `seeds/quantum-ledger.md`, not duplicated here. Headline honest state: below-
+  threshold QEC is a **finding on two modalities** (Willow superconducting Λ=2.14; Harvard-led neutral-atom),
+  *not three* — trapped-ion "below-threshold" is unsupported (beyond-break-even only); logical-qubit counts
+  are **incommensurable** (d=7 vs d=4 vs d=2, correction vs detection); **no classically-verifiable
+  commercial quantum advantage exists** (Sycamore 2019 and IBM 2023 utility were reverted; Quantum Echoes /
+  Helios are vendor-run-peer-reviewed / claim, not findings). **findings + one new grade.**
 
 ## Gardener's log
 - 2026-06-26 — Garden created. Planted `root-gauge` (first seed). Rules set (seven + amendment).
@@ -74,3 +91,31 @@ Real 2026 work the garden measures against (kept honest — claims vs findings):
   collided with the `stage:` field and with the sibling naming convention (seeds named for what they *are*);
   `root-gauge` names the instrument — the gauge for root-emergence, sibling to `frontier-ledger`. A pure
   rename + reference sweep across 7 files; no design change; git preserves the prior path. Seeds still 4.
+- 2026-07-06 — Session "quantum." An outside survey of the July-2026 quantum-computing frontier arrived
+  proposing that loam and quantum merge at the **method, not the substrate**, with three seeds — deliberately
+  handed as *claims-with-sources*, not findings, citing this soil's own 2026-06-27 lesson. Verified primaries
+  before anchoring anything (a 19-agent pass: 8 primary-source clusters with adversarial re-votes + 3
+  adversarial seed critics). **The verification corrected the survey in ways that changed the seeds:**
+  (1) "below-threshold QEC on three modalities" → *two* (superconducting Willow + neutral-atom); trapped-ion
+  is *beyond break-even*, not below-threshold — no primary supports the stronger phrasing. (2) "every
+  advantage claim was spoofed" → only the two efficiently-checkable ones (Sycamore 2019, IBM 2023 utility,
+  out-simulated in ~12 days); post-2023 large RCS runs are *unsimulated but classically unverifiable* — a
+  different, worse state. (3) The survey's Tegmark citation was the **wrong paper** — quant-ph/0005025 is the
+  Hagan–Hameroff rebuttal; Tegmark's bound is quant-ph/9907009 — and both bounds are *calculations* (claim
+  vs claim), not measurements. (4) Certified randomness "first application of advantage" is press framing;
+  the paper says "a step towards," security holds only vs a restricted adversary, cert cost was 1.1 exaFLOPS
+  across four DOE machines. (5) Magic-state "first" is press framing; Quantum Echoes/Helios are vendor-run-
+  peer-reviewed / claim, graded below "finding." **All three critics returned plant-reshaped** (none
+  plant-as-is, none prune). Planted, reshaped: **`quantum-ledger`** (climber) — own 3-clause falsifier
+  replacing a mislocated one, a simulated-fork disclosure (it tests arrangement *expressiveness*, not
+  commons's untrusted-fork machinery), the new `finding-reverted-to-claim` cell state and vendor-run evidence
+  grade as *declared upstream PRs*, and a harvest/retirement condition; **`interactive-gauge`** (renamed from
+  `proof-not-report`; climber) — falsifier given prune + re-root clauses, the "strictly harder" arm softened
+  to an ingredient-absence diagnosis, the delta over `root-gauge` written in (passive/XEB-grade vs
+  interactive/Mahadev-grade), premise recounted from "three breaches" to one-instrument+one-theorem+one-demo;
+  **`substrate-null`** (renamed from `decoherence`; perennial) — seed-level kill-conditions added over its
+  flip-list, flips (b)/(c) operationalized finite, its design made the reusable substrate-claim adjudication
+  protocol. Two mechanisms cross-pollinated **into** `frontier-ledger`/`atlas` (reverted-finding
+  certification-history; typed glowing holes). **Lesson reinforced:** the survey was built to respect
+  2026-06-27, and verification earned its keep — five substantive corrections, one a miscited primary that
+  would have inverted the substrate debate. No rule changed; planting needs no decision. Seeds 4 → 7.
