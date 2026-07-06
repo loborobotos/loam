@@ -1,11 +1,11 @@
 ---
 name: frontier-ledger
 crop-type: cover-crop          # yield is the commons: it feeds every seed's frontier-watch
-intended-yield: soil-enrichment   # a recurring instrument; may become runnable later
-stage: seed
+intended-yield: runnable-artifact   # runner-seed; its runtime (DB/ingestion/surface) grafts downstream
+stage: sprout
 planted: 2026-06-26
-updated: 2026-06-26
-cross-pollinates: [root-sprout]
+updated: 2026-07-05
+cross-pollinates: [root-sprout, atlas]
 ---
 
 ## Question
@@ -39,6 +39,22 @@ The honest output is two objects, never one number:
 (a) an **instrumented sub-vector** over faculties that *have* gauges, each source marked
 claim-vs-finding, and each carrying the caveat that the benchmark measures the *proxy*, not the rich
 faculty; (b) an explicit **no-instrument set** (the glowing cards). No instrument → "—", never a guess.
+
+## Surface, data shape & the atlas split (2026-07-05)
+This ledger is an **instrument** — the honest evidence data. Its *surfacing* now lives in the general
+`atlas` seed: the ledger is the atlas's **first exemplar render**, and the atlas is not frontier-exclusive.
+
+Honest data shape (design-level; the runtime grafts downstream): each faculty holds evidence as a
+**per-faculty distribution**, aggregated to a **vector with holes — never a single scalar "% conscious."**
+No cross-faculty number exists to render; holes stay typed holes; claim-vs-finding stays first-class; a
+success score measures the *proxy*, not the rich faculty.
+
+**First forkable exemplar of `commons`.** The ledger is the first garden-component a gardener (or their
+agent) forks and *rearranges*: its variables — the faculty set, the per-faculty weights (borrowed from
+`root-sprout`, currently uniform), the chosen instruments and proxies — are exactly the *arrangement* a
+fork tunes. A fork may stay private or open; forks are surfaced (through the `atlas`) by symbiosis
+potential. What a *runnable* ledger would need — a store, GitHub-driven ingestion with a claim→finding
+certification gate, an MCP/JSON-LD backend — grafts downstream onto `engine-template`, not here.
 
 ## The ledger — first cultivation (2026-06-26)
 Honest pass. "finding" = an independent measured benchmark result; "claim" = vendor/forecast assertion.
@@ -104,3 +120,11 @@ vendor/self-report figures kept as claims)
   emotion" was the Opus 4.6 *self-reported consciousness* figure (a self-report, now flagged as such);
   ARC-AGI-3 "<0.4%" sharpened to "<1% (best 0.37%)"; Butlin date and the V-JEPA "ICLR 2026" venue
   corrected. Lesson logged to soil: a web-search summary is a claim *about* a finding, not a finding.
+- 2026-07-05 — **Sprouted (seed → sprout): surfacing split out; the ledger becomes an instrument.** The
+  ledger's *surface* moved to the new general `atlas` seed (the ledger is the atlas's first exemplar render;
+  the atlas is not frontier-exclusive). Sharpened the honest data shape — each faculty a distribution,
+  aggregated to a vector-with-holes, **no single scalar "% conscious"** by construction; holes stay typed,
+  claim-vs-finding first-class, the score measures the proxy. Named the ledger the **first forkable/
+  rearrangeable exemplar** of the new `commons` seed: its variables (faculty set, per-faculty weights from
+  `root-sprout`, chosen instruments) are the *arrangement* a fork tunes. intended-yield → runnable-artifact;
+  the runtime (store, GitHub-driven ingestion with a claim→finding gate, MCP backend) grafts downstream.

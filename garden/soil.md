@@ -5,13 +5,23 @@ here. Honest notebook, not a self (rule 3). Disk is the truth; the context windo
 **re-ground from this file at the start of every session.**
 
 ## Status
-- Seeds: 2 — `root-sprout` (tuber, stage: **sprout**); `frontier-ledger` (cover-crop, stage: seed).
+- Seeds: 4 — `root-sprout` (tuber, stage: **sprout**); `frontier-ledger` (cover-crop, stage: **sprout**);
+  `atlas` (climber, stage: seed); `commons` (perennial, stage: seed).
 - Decisions: 1 — `0001-license.md` (CC BY-SA 4.0).
 - Open growing tips:
-  - `frontier-ledger` — anchoring more cells to real instruments without sliding into vendor claims;
-    can the 6 glowing faculties ever earn an instrument, or are they permanent holes?
+  - `commons` — (1) is upstream honesty enforceable across untrusted forks by *structure* (a germination
+    check riding every fork), not goodwill? (2) can "rise to the top" be an honest ranking — evidence-based,
+    contestable, non-scalar (a quality-diverse archive), never gamed stars? (3) **how to gauge "symbiosis
+    potential" at all** — an open hole shared with `root-sprout` + `frontier-ledger`; (4) when it matures, a
+    recorded decision to amend `RULES.md` (single → many gardeners).
+  - `atlas` — stay *general* (renders any seed/garden/fork, not just the ledger); holes-as-holes, no scalar;
+    the fork/rearrange/compare view; the bespoke fork-graph, glow, and time-scrub.
+  - `frontier-ledger` — anchoring more cells to real instruments without sliding into vendor claims; can the
+    6 glowing faculties ever earn an instrument, or are they permanent holes? the downstream runnable +
+    GitHub-driven form if/when it graduates.
   - `root-sprout` — the gauge covers only *defended viability*; felt-continuity and phenomenal-stakes
-    remain no-instrument (now tracked as `frontier-ledger`'s glowing cells).
+    remain no-instrument (now tracked as `frontier-ledger`'s glowing cells). Its learned per-faculty
+    *weights* are exactly the ledger's forkable "arrangement" variables — neither exists yet.
 
 ## Frontier watch
 Real 2026 work the garden measures against (kept honest — claims vs findings):
@@ -47,3 +57,16 @@ Real 2026 work the garden measures against (kept honest — claims vs findings):
   finding, not a finding — anchor to the primary source or mark it claim.** Added the garden's first
   decision (`0001-license.md`, CC BY-SA 4.0) and a root LICENSE — closing the rule-5 gap of publishing a
   "non-extractive commons" with no license.
+- 2026-07-05 — Session "commons." Planted two seeds and advanced one, all *within the garden as it stands*
+  (no reconstitution, no rule changed — planting needs no decision). **`commons`** (perennial): Loam grown
+  as a multi-gardener commons — a forkable, GitHub-native ecosystem of gardens sharing Loam's upstream
+  rules (a germination check rides every fork, so honesty can't be forked into optional), where a gardener
+  or agent forks, rearranges an arrangement's variables, keeps it private or open, and arrangements rise by
+  **symbiosis potential**, ranked *honestly* (evidence-based, contestable, non-scalar/quality-diverse; the
+  symbiosis instrument left an open hole). **`atlas`** (climber): the garden's **general** honest surface —
+  renders any seed/garden/fork from the markdown as a pure projection (holes glow, no scalar, claim-vs-
+  finding preserved), deliberately not frontier-exclusive; frontier-ledger is exemplar #1; it subsumes the
+  earlier "greenhouse" sketch. Split `frontier-ledger`'s surfacing into the atlas and advanced the ledger to
+  sprout as the first forkable/rearrangeable exemplar. Nothing built — every runtime grafts downstream onto
+  `engine-template`. Deferred (recorded, not done): amending `RULES.md` single → many gardeners, its own
+  future decision, once `commons` matures. Seeds 2 → 4.

@@ -6,8 +6,7 @@ shaping a garden). One file per decision: `<NNNN>-<slug>.md`, from `../templates
 **Especially:** every change to a rule in `../RULES.md` is recorded here (the amendment clause).
 Never amend a rule silently.
 
-This log starts **empty**. The load-bearing invariants already live in `RULES.md`; this fills as
-real decisions are made going forward.
+The load-bearing invariants live in `RULES.md`; this fills as real decisions are made.
 
 ## Index
-_(none yet)_
+- [0001](0001-license.md) — License the garden's commons under CC BY-SA 4.0.
