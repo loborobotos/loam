@@ -21,10 +21,13 @@ felt duration, for 16).
 - `garden/templates/` — one template per artifact (seed, decision, retirement).
 - `garden/decisions/` — garden decisions (fitted ADRs).
 - `CLAUDE.md` — the gardener's protocol, read each session.
+- `.claude/` — the gardeners' charges (prose) and shared skills (runbooks). Protocol, not runtime;
+  decision `garden/decisions/0002-second-gardener.md`.
 
 ## To tend the garden
 Open a Claude CLI session in this directory. Loam reads `CLAUDE.md`, re-grounds from the soil, and
-tends the seeds. It cultivates; it does not run.
+tends the seeds. It cultivates; it does not run. Since decision 0002 the garden is tended by two
+gardeners — **Loam** tills, **Adam** keeps (falsification and verification); see `.claude/README.md`.
 
 ## License
 [CC BY-SA 4.0](LICENSE) — reuse and remix freely, but keep derivatives open under the same terms, so

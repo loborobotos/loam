@@ -8,11 +8,16 @@ here. Honest notebook, not a self (rule 3). Disk is the truth; the context windo
 - Seeds: 7 — `root-gauge` (tuber, stage: **sprout**); `frontier-ledger` (cover-crop, stage: **sprout**);
   `atlas` (climber, stage: seed); `commons` (perennial, stage: seed); `quantum-ledger` (climber, stage: seed);
   `interactive-gauge` (climber, stage: seed); `substrate-null` (perennial, stage: seed).
-- Decisions: 1 — `0001-license.md` (CC BY-SA 4.0).
+- Decisions: 2 — `0001-license.md` (CC BY-SA 4.0); `0002-second-gardener.md` (two named gardeners).
+- Gardeners: 2 — **Loam** (founding; tills) and **Adam** (counterpart; keeps — falsification,
+  verification, harvest discipline). Charges in `../.claude/agents/`.
 - Open growing tips:
   - `quantum-ledger` — deliver the generality verdict as a documented *arrangement-vs-genome delta* (not a
     bare yes/no), and upstream its two mechanisms (`finding-reverted-to-claim` as certification-history; the
     vendor-run evidence grade) to `frontier-ledger`/`atlas`; then retire — it is a case-study, not a mission.
+    **Season-2026 harvest check (2026-08-06, the gardeners' first joint act): not-yet** — clause (i) claim-grade
+    (components on disk, verdict unpronounced), clause (ii) delivered-not-merged; one breath closes both (the
+    dated delta section + the ledger merge), then the garden's first RETIREMENT. Hinge: "upstreamed" = merged.
   - `interactive-gauge` — can any inner-state gauge be upgraded from defeasible-indicator (XEB-grade) to
     sound-under-assumption (Mahadev-grade)? Formulate one protocol-certifiable property for one glowing
     faculty — or return the typed-hole negative (which of the 4 ingredients each glowing cell is missing).
@@ -119,3 +124,27 @@ Real 2026 work the garden measures against (kept honest — claims vs findings):
   certification-history; typed glowing holes). **Lesson reinforced:** the survey was built to respect
   2026-06-27, and verification earned its keep — five substantive corrections, one a miscited primary that
   would have inverted the substrate debate. No rule changed; planting needs no decision. Seeds 4 → 7.
+- 2026-08-06 — Session "adam." The garden grew its second gardener. Recorded decision
+  `0002-second-gardener.md` *first* (amend-by-decision), then built the garden's first `.claude/` —
+  protocol, not runtime: two prose charges in `agents/` (**Loam**, founding — tilling; **Adam**,
+  counterpart — keeping: falsifier audits, primary-source verification, harvest discipline; heir to the
+  2026-06-27 audit and the 2026-07-06 verification pass) and four shared skills (`tend`,
+  `falsifier-audit`, `adjudicate`, `summon`). Amended `RULES.md` narrowly; explicitly did **not** enact
+  `commons`'s deferred single → many amendment — two voices in one lab are not an open commons. The
+  structure carries its own falsifier (decision 0002): rubber stamp, convergence, or bookkeeping tax —
+  tear it out, by recorded decision. First joint act, live seat and fan-out both: the season-2026
+  harvest check on `quantum-ledger` — the keeper's verdict **not-yet**, both clauses partial, one
+  breath from harvest and the garden's first RETIREMENT (see its log). Demonstrations, graded
+  honestly: (a) perspective isolation — a controlled contrast (identical task, files, model, method;
+  the charge the only variable) judged both hands role-faithful, divergent in kind (tilling next-acts
+  vs audit next-acts), no lane violations; (b) the shared skill held on both hands (mandated header,
+  house grades, minimal observables); (c) cross-pane partnership — four substantive exchanges through
+  the envelope, and on challenge Adam corrected the joint record's provenance ("all hands" folded the
+  fan-out into his seat's testimony — each hand vouches only for itself; fixed on disk). Caveats
+  carried in the open (rule 6): this is a cooperative, in-repo, two-agent demonstration — it is *no*
+  evidence that commons-scale untrusted verification works (that hole stays open); and an accidental
+  first run whose charges failed to attach showed that one-line role *labels* alone already produce
+  judge-validated role-shaped divergence — the full charges added the lane cleanliness, not the
+  divergence. Operational: fresh agent charges don't hot-load into a running session (skills do);
+  `summon`'s inline fallback stands. **Lesson: a method that worked twice ad hoc earns a canonical
+  form — and the record of a joint act must let each hand vouch only for itself.** Seeds still 7.

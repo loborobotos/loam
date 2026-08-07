@@ -10,3 +10,4 @@ The load-bearing invariants live in `RULES.md`; this fills as real decisions are
 
 ## Index
 - [0001](0001-license.md) — License the garden's commons under CC BY-SA 4.0.
+- [0002](0002-second-gardener.md) — Grow the garden a second gardener under one protocol.

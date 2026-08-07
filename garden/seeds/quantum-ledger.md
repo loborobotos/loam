@@ -4,7 +4,7 @@ crop-type: climber              # takes shape only on frontier-ledger's arrangem
 intended-yield: understanding   # a generality verdict + upstreamable mechanisms; not a runner
 stage: seed
 planted: 2026-07-06
-updated: 2026-07-06
+updated: 2026-08-06
 cross-pollinates: [frontier-ledger, commons, atlas]
 ---
 
@@ -171,3 +171,21 @@ Primaries consulted 2026-07-06 (see soil log). Grades as above.
   retirement condition so it stays a case-study, not a standing quantum mission. Two mechanisms to
   upstream to `frontier-ledger`/`atlas`: the reverted-finding certification-history event, and (from
   its sibling `interactive-gauge`) typed holes.
+- 2026-08-06 — **First joint harvest check (Loam + Adam, decision 0002).** The garden's first act as
+  two gardeners: the keeper's season-2026 check of this seed's harvest condition, run live (Adam's
+  seat, cross-pane) and as a controlled two-persona fan-out on the same disk with the same shared
+  method (`.claude/skills/falsifier-audit/`, harvest checks). The keeper's verdict: **not-yet**;
+  the fan-out's two hands concurred on their own record (each vouches only for itself — Adam's
+  flag, on challenge, against folding the fan-out into his seat's testimony).
+  Clause (i): the delta's raw material is all on disk — boundary declared pre-fork, table grown
+  inside the arrangement, exactly two genome extensions named — but no dated entry pronounces the
+  verdict in the mandated form ("generalized with exactly these declared genome extensions — here
+  is the delta"); graded **claim**. Clause (ii): both mechanisms *arrived* upstream —
+  `frontier-ledger`'s own log confirms receipt but states "Nothing merged into the ledger's schema
+  yet," and `atlas` notes only a render-test, no design change — delivered, not merged; partial.
+  Adam's binding step this season: in one breath, write the dated arrangement-vs-genome delta
+  section here and merge the two mechanisms into `frontier-ledger`'s schema with a dated log line —
+  then retire via `../templates/RETIREMENT.md`, its first use. The hinge he named (what would
+  re-root his verdict): not-yet rests on "upstreamed" meaning *merged*; a recorded decision reading
+  it as delivered-as-PR would collapse the check to clause (i) alone. Scope guard not in breach:
+  the table is untouched since planting — the seed is stalled short of harvest, not overgrowing it.
